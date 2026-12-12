@@ -1,6 +1,6 @@
 {
   "_comment": "This file is auto-updated by the GitHub Actions workflow. Do not edit manually.",
-  "lastUpdated": "2026-12-11T19:55:17.380Z",
+  "lastUpdated": "2026-12-12T07:47:26.718Z",
   "prices": {
     "iphone-15-128gb": {
       "productId": "iphone-15-128gb",
@@ -8,10 +8,10 @@
       "currentPrice": 59900,
       "previousPrice": 59900,
       "lowestPrice": 9999,
-      "lastChecked": "2026-12-10T05:51:38.977Z",
-      "lastError": "2026-12-11T19:55:17.379Z",
-      "lastErrorMessage": "Could not find a price on the page. The page layout may have changed.",
-      "consecutiveFailures": 2
+      "lastChecked": "2026-12-12T07:47:26.718Z",
+      "lastError": null,
+      "lastErrorMessage": null,
+      "consecutiveFailures": 0
     }
   }
 }
